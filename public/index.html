@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tropicatto | Mercado de Frutas Selecionadas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="bg-yellow-400 p-4 shadow-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-slate-800 italic">TROPICATTO</h1>
+            <div class="flex gap-4 items-center">
+                <span id="cart-count" class="bg-red-600 text-white px-2 rounded-full text-xs">0</span>
+                <button onclick="toggleCart()" class="font-semibold"></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-slate-800 text-white text-xs py-2 text-center">
+        📍 Distribuição via CEASA: Av. Mário Gurgel, 5468 - Cariacica/ES | 📞 (27) 99822-3209
+    </div>
+
+    <main class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-4 gap-6">
+        
+        <section class="md:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-4" id="lista-frutas">
+        </section>
+
+        <aside id="carrinho-sidebar" class="bg-white p-4 rounded-lg shadow-lg h-fit sticky top-20 border border-slate-200">
+            <h2 class="font-bold text-lg mb-4 border-b pb-2 text-slate-700">Resumo da Compra</h2>
+            
+            <div id="itens-carrinho" class="text-sm space-y-3 mb-4">
+                <p class="text-gray-400 italic text-center">Carrinho vazio...</p>
+            </div>
+
+            <div class="border-t pt-4">
+                <p class="flex justify-between font-bold text-lg">
+                    Total: <span id="total-preco" class="text-green-600">R$ 0,00</span>
+                </p>
+                
+                <button onclick="finalizarPagamento()" class="btn-checkout w-full bg-blue-600 text-white font-bold py-3 mt-4 rounded hover:bg-blue-700 transition shadow-md uppercase tracking-wider">
+                    PAGAR AGORA
+                </button>
+
+                <p class="text-[10px] text-gray-400 mt-2 text-center">
+                    Pagamento seguro via Mercado Pago (Pix, Cartão ou Boleto)
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+    <footer class="footer-simples">
+    <footer class="fixed bottom-0 right-0 px-6 py-4 text-gray-400 text-xs">
+        <p class="text-gray-400 text-sm font-medium">
+            &copy; 2024 <span class="text-green-500">Tropicatto</span>. 
+            Todos os direitos reservados.
+        </p>
+        <p class="text-gray-300 text-xs mt-1 italic">
+    
+        </p>
+    </div>
+</footer>
+</body>
+</html>
